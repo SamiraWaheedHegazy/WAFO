@@ -10,8 +10,8 @@ WAFO is a hybrid wrapper algorithm in which one PSO or GA search jointly selects
 | `src/` | `wafo_framework.py` (methods M1–M8), `wafo_plus.py` (M9–M10 and ablation), `replication.py` (re-implementation of the two published PIMA methods), report scripts |
 | `notebooks/` | Google Colab notebooks that run the scripts and resume after a disconnect |
 | `data/` | PIMA Indians Diabetes (`diabetes.csv`) and Statlog (Heart) (`heart_statlog.csv`); WDBC is loaded from scikit-learn |
-| `experiments/` | Additional analyses: one-hot encoding (Heart), mean vs. median imputation, sensitivity summary |
-| `results/` | Per-method and per-fold results (Excel) |
+| `experiments/` | Additional analyses: one-hot encoding (Heart), mean vs. median imputation, repeated cross-validation with three seeds (`seeds_analysis.py`), sensitivity summary |
+| `results/` | Per-method and per-fold results, sensitivity analyses and repeated cross-validation (Excel) |
 
 ## Evaluation protocol
 Nested stratified cross-validation: outer 5 folds (seed 42) for testing, inner 5 folds for every selection. All pre-processing (zeros → missing, median imputation, z-score scaling, resampling) is fitted on training folds only.
@@ -26,6 +26,8 @@ WAFO_DATASET=heart WAFO_DATA=../data/heart_statlog.csv WAFO_OUT=results_heart py
 python wafo_plus.py                                        # WAFO+ (M9–M10) and ablation
 python replication.py                                      # published methods under identical conditions
 ```
+Repeated cross-validation: run `wafo_framework.py` with `WAFO_SEED=7` and `WAFO_SEED=2026`, then `python experiments/seeds_analysis.py`.
+
 Optional environment variables: `WAFO_SEED` (default 42), `WAFO_ALPHA` (fitness weight, default 0.99), `WAFO_EXTRA_LEARNERS=1` (adds Gaussian Naive Bayes to the learner set), `WAFO_AUTOML_BUDGET` (seconds, default 60).
 
 ## Citation
