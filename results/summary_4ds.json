@@ -1,0 +1,290 @@
+{
+ "pima": {
+  "table": [
+   {
+    "method": "Traditional ML",
+    "acc": 75.305,
+    "sd": 2.353,
+    "mcc": 0.439,
+    "nf": 8.0,
+    "rank": 4.667
+   },
+   {
+    "method": "PSO",
+    "acc": 75.171,
+    "sd": 3.228,
+    "mcc": 0.434,
+    "nf": 4.867,
+    "rank": 4.367
+   },
+   {
+    "method": "GA",
+    "acc": 75.171,
+    "sd": 3.228,
+    "mcc": 0.434,
+    "nf": 4.867,
+    "rank": 4.367
+   },
+   {
+    "method": "AutoML",
+    "acc": 75.518,
+    "sd": 2.703,
+    "mcc": 0.444,
+    "nf": 8.0,
+    "rank": 4.367
+   },
+   {
+    "method": "Seq PSO+AutoML",
+    "acc": 74.739,
+    "sd": 3.016,
+    "mcc": 0.425,
+    "nf": 4.533,
+    "rank": 5.167
+   },
+   {
+    "method": "Seq GA+AutoML",
+    "acc": 74.695,
+    "sd": 3.042,
+    "mcc": 0.425,
+    "nf": 4.533,
+    "rank": 5.3
+   },
+   {
+    "method": "Adv PSO+AutoML",
+    "acc": 75.128,
+    "sd": 2.659,
+    "mcc": 0.435,
+    "nf": 5.133,
+    "rank": 4.3
+   },
+   {
+    "method": "Adv GA+AutoML",
+    "acc": 76.345,
+    "sd": 2.306,
+    "mcc": 0.463,
+    "nf": 4.8,
+    "rank": 3.467
+   }
+  ],
+  "friedman": [
+   6.226956521739135,
+   0.5135130351244306
+  ]
+ },
+ "heart": {
+  "table": [
+   {
+    "method": "Traditional ML",
+    "acc": 82.964,
+    "sd": 3.972,
+    "mcc": 0.658,
+    "nf": 13.0,
+    "rank": 3.0
+   },
+   {
+    "method": "PSO",
+    "acc": 79.136,
+    "sd": 3.988,
+    "mcc": 0.579,
+    "nf": 8.4,
+    "rank": 5.167
+   },
+   {
+    "method": "GA",
+    "acc": 79.754,
+    "sd": 4.284,
+    "mcc": 0.591,
+    "nf": 8.067,
+    "rank": 4.9
+   },
+   {
+    "method": "AutoML",
+    "acc": 80.494,
+    "sd": 4.307,
+    "mcc": 0.608,
+    "nf": 13.0,
+    "rank": 4.5
+   },
+   {
+    "method": "Seq PSO+AutoML",
+    "acc": 80.124,
+    "sd": 3.532,
+    "mcc": 0.601,
+    "nf": 7.667,
+    "rank": 5.1
+   },
+   {
+    "method": "Seq GA+AutoML",
+    "acc": 80.247,
+    "sd": 3.876,
+    "mcc": 0.604,
+    "nf": 7.533,
+    "rank": 5.0
+   },
+   {
+    "method": "Adv PSO+AutoML",
+    "acc": 80.987,
+    "sd": 4.169,
+    "mcc": 0.617,
+    "nf": 7.8,
+    "rank": 4.5
+   },
+   {
+    "method": "Adv GA+AutoML",
+    "acc": 81.975,
+    "sd": 4.228,
+    "mcc": 0.638,
+    "nf": 7.467,
+    "rank": 3.833
+   }
+  ],
+  "friedman": [
+   10.614655172413812,
+   0.15633312340329975
+  ]
+ },
+ "wdbc": {
+  "table": [
+   {
+    "method": "Traditional ML",
+    "acc": 97.716,
+    "sd": 1.546,
+    "mcc": 0.952,
+    "nf": 30.0,
+    "rank": 2.7
+   },
+   {
+    "method": "PSO",
+    "acc": 96.722,
+    "sd": 1.385,
+    "mcc": 0.93,
+    "nf": 15.467,
+    "rank": 4.7
+   },
+   {
+    "method": "GA",
+    "acc": 96.781,
+    "sd": 1.804,
+    "mcc": 0.931,
+    "nf": 12.867,
+    "rank": 4.6
+   },
+   {
+    "method": "AutoML",
+    "acc": 96.138,
+    "sd": 2.498,
+    "mcc": 0.918,
+    "nf": 30.0,
+    "rank": 4.7
+   },
+   {
+    "method": "Seq PSO+AutoML",
+    "acc": 96.605,
+    "sd": 1.439,
+    "mcc": 0.928,
+    "nf": 14.333,
+    "rank": 4.8
+   },
+   {
+    "method": "Seq GA+AutoML",
+    "acc": 96.255,
+    "sd": 1.703,
+    "mcc": 0.921,
+    "nf": 12.133,
+    "rank": 5.033
+   },
+   {
+    "method": "Adv PSO+AutoML",
+    "acc": 97.075,
+    "sd": 1.677,
+    "mcc": 0.938,
+    "nf": 13.4,
+    "rank": 3.667
+   },
+   {
+    "method": "Adv GA+AutoML",
+    "acc": 95.961,
+    "sd": 2.064,
+    "mcc": 0.914,
+    "nf": 11.867,
+    "rank": 5.8
+   }
+  ],
+  "friedman": [
+   17.248201438848927,
+   0.015863961264524273
+  ]
+ },
+ "parkinson": {
+  "table": [
+   {
+    "method": "Traditional ML",
+    "acc": 81.621,
+    "sd": 5.271,
+    "mcc": 0.471,
+    "nf": 753.0,
+    "rank": 4.733
+   },
+   {
+    "method": "PSO",
+    "acc": 80.954,
+    "sd": 3.643,
+    "mcc": 0.48,
+    "nf": 280.6,
+    "rank": 4.4
+   },
+   {
+    "method": "GA",
+    "acc": 79.634,
+    "sd": 3.898,
+    "mcc": 0.447,
+    "nf": 76.533,
+    "rank": 5.3
+   },
+   {
+    "method": "AutoML",
+    "acc": 80.167,
+    "sd": 3.773,
+    "mcc": 0.414,
+    "nf": 753.0,
+    "rank": 4.967
+   },
+   {
+    "method": "Seq PSO+AutoML",
+    "acc": 80.557,
+    "sd": 5.001,
+    "mcc": 0.43,
+    "nf": 280.6,
+    "rank": 5.133
+   },
+   {
+    "method": "Seq GA+AutoML",
+    "acc": 80.69,
+    "sd": 4.889,
+    "mcc": 0.459,
+    "nf": 76.533,
+    "rank": 4.7
+   },
+   {
+    "method": "Adv PSO+AutoML",
+    "acc": 82.941,
+    "sd": 3.716,
+    "mcc": 0.512,
+    "nf": 161.067,
+    "rank": 3.333
+   },
+   {
+    "method": "Adv GA+AutoML",
+    "acc": 82.403,
+    "sd": 3.45,
+    "mcc": 0.503,
+    "nf": 165.4,
+    "rank": 3.433
+   }
+  ],
+  "friedman": [
+   10.318914334181521,
+   0.1712096556402919
+  ]
+ }
+}

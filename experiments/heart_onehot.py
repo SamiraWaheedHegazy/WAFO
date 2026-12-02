@@ -1,13 +1,13 @@
 # Heart: one-hot encoding of nominal attributes; same outer folds/seed as the main run.
 # Runs Traditional (6 clfs, best by inner CV), AutoML, WAFO-GA, WAFO-PSO.
 import os, sys, pickle, time, numpy as np, pandas as pd
-sys.path.insert(0, "/home/claude/wafo")
-src = pd.read_csv("/home/claude/wafo/heart_statlog.csv")
+sys.path.insert(0, os.environ.get("WAFO_ROOT", "."))
+src = pd.read_csv(os.environ.get("WAFO_ROOT", ".") + "/heart_statlog.csv")
 NOM = ["chest", "resting_electrocardiographic_results", "slope", "thal"]
 oh = pd.get_dummies(src, columns=NOM, prefix=NOM, dtype=float)
 oh = oh[[c for c in oh.columns if c != "Outcome"] + ["Outcome"]]
-oh.to_csv("/home/claude/wafo/exp2/heart_onehot.csv", index=False)
-os.environ.update(WAFO_DATASET="heart", WAFO_DATA="/home/claude/wafo/exp2/heart_onehot.csv", WAFO_OUT="/home/claude/wafo/exp2/out_heart_onehot")
+oh.to_csv(os.path.join(os.environ.get("WAFO_ROOT", "."), "exp2") + "/" + "heart_onehot.csv", index=False)
+os.environ.update(WAFO_DATASET="heart", WAFO_DATA=os.path.join(os.environ.get("WAFO_ROOT", "."), "exp2") + "/" + "heart_onehot.csv", WAFO_OUT=os.path.join(os.environ.get("WAFO_ROOT", "."), "exp2") + "/" + "out_heart_onehot")
 import wafo_framework as W
 from sklearn.model_selection import StratifiedKFold
 from sklearn.metrics import accuracy_score
@@ -25,6 +25,6 @@ for f, (tr, te) in enumerate(skf.split(W.X_all, W.y_all)):
         cols = np.flatnonzero(mask); pp = W.make_pipe(build(h, W.CFG["seed"])).fit(Xtr[:, cols], ytr)
         r[algo] = (accuracy_score(yte, pp.predict(Xte[:, cols])), int(mask.sum()), name)
     res[f] = r; print(f, r, flush=True)
-pickle.dump(dict(res=res, cols=W.FEATURES), open("/home/claude/wafo/exp2/heart_onehot.pkl", "wb"))
+pickle.dump(dict(res=res, cols=W.FEATURES), open(os.path.join(os.environ.get("WAFO_ROOT", "."), "exp2") + "/" + "heart_onehot.pkl", "wb"))
 for k in ["Traditional", "AutoML", "WAFO-GA", "WAFO-PSO"]:
     a = [res[f][k][0] for f in res]; print(k, round(np.mean(a) * 100, 2), round(np.std(a, ddof=1) * 100, 2), np.mean([res[f][k][1] for f in res]))

@@ -66,7 +66,7 @@ if QUICK:
     CFG.update(outer_folds=2, inner_folds=3, automl_budget=10)
     CFG["pso"].update(n_particles=8, n_iter=5); CFG["ga"].update(pop_size=10, n_gen=5)
     CFG["adv_pso"].update(n_particles=6, n_iter=4); CFG["adv_ga"].update(pop_size=6, n_gen=4)
-if os.environ.get("WAFO_DATASET", "pima").lower() == "wdbc" and not QUICK:
+if os.environ.get("WAFO_DATASET", "pima").lower() in ("wdbc", "parkinson") and not QUICK:
     # 2^30 subsets: equal evaluation budget (600 candidates) for PSO and GA wrappers
     CFG["pso"].update(n_particles=20, n_iter=30); CFG["ga"].update(pop_size=20, n_gen=30)
     CFG["adv_pso"].update(n_particles=20, n_iter=30); CFG["adv_ga"].update(pop_size=20, n_gen=30)
@@ -80,6 +80,12 @@ DATASET = os.environ.get("WAFO_DATASET", "pima").lower()
 if DATASET == "heart":
     # Statlog (Heart), UCI: 270 x 13, positive class = presence of heart disease
     df = pd.read_csv(os.environ.get("WAFO_DATA", "heart_statlog.csv"))
+    FEATURES = [c for c in df.columns if c != "Outcome"]
+    X_raw = df[FEATURES].copy().astype(float)
+elif DATASET == "parkinson":
+    # Parkinson's Disease Classification (Sakar et al., 2019), UCI: 252 subjects x 753 speech features,
+    # three recordings per subject averaged per subject so that no patient appears in both training and test folds
+    df = pd.read_csv(os.environ.get("WAFO_DATA", "parkinson_subject_mean.csv"))
     FEATURES = [c for c in df.columns if c != "Outcome"]
     X_raw = df[FEATURES].copy().astype(float)
 elif DATASET == "wdbc":
@@ -153,6 +159,12 @@ if os.environ.get("WAFO_EXTRA_LEARNERS", "0") == "1":   # extended learner set (
     CASH_SPACE.append(("NB", lambda h, s: GaussianNB(var_smoothing=_log(h[0], 1e-12, 1e-1)),
                              lambda h: dict(var_smoothing=float(f"{_log(h[0], 1e-12, 1e-1):.2e}"))))
 N_HP = 3
+# Optional sparse initialisation for high-dimensional data: each feature starts selected with probability INIT_P
+INIT_P = float(os.environ.get("WAFO_INIT_P", "0.5"))
+def _sparse_feat(rng, shape):
+    """Continuous feature genes in [0,1] with P(gene > 0.5) = INIT_P."""
+    u = rng.random(shape); on = rng.random(shape) < INIT_P
+    return np.where(on, 0.5 + 0.5 * u, 0.5 * u)
 DIM_ADV = N_FEAT + 1 + N_HP   # [feature genes | algorithm gene | hyper-parameter genes]
 
 def decode(x):
@@ -211,6 +223,8 @@ def binary_pso(eval_fn, n, p, rng):
     """Kennedy & Eberhart (1997) binary PSO with sigmoid transfer and linearly decreasing inertia."""
     V = rng.uniform(-1, 1, (p["n_particles"], n))
     X = (rng.random((p["n_particles"], n)) < 0.5).astype(int)
+    if INIT_P != 0.5:
+        V = V + np.log(INIT_P / (1 - INIT_P)); X = (rng.random(X.shape) < INIT_P).astype(int)
     X[X.sum(1) == 0, 0] = 1
     fit = np.array([eval_fn(x)[0] for x in X])
     pbest, pfit = X.copy(), fit.copy()
@@ -238,6 +252,7 @@ def _tournament(fit, k, rng):
 def binary_ga(eval_fn, n, p, rng):
     """Binary GA: tournament selection, uniform crossover, bit-flip mutation, elitism."""
     P = (rng.random((p["pop_size"], n)) < 0.5).astype(int)
+    if INIT_P != 0.5: P = (rng.random(P.shape) < INIT_P).astype(int)
     P[P.sum(1) == 0, 0] = 1
     fit = np.array([eval_fn(x)[0] for x in P])
     curve = [fit.max()]
@@ -270,6 +285,7 @@ def binary_ga(eval_fn, n, p, rng):
 # %%
 def continuous_pso(eval_fn, d, p, rng):
     X = rng.random((p["n_particles"], d)); V = rng.uniform(-0.1, 0.1, X.shape)
+    if INIT_P != 0.5: X[:, :N_FEAT] = _sparse_feat(rng, (len(X), N_FEAT))
     fit = np.array([eval_fn(x)[0] for x in X])
     pbest, pfit = X.copy(), fit.copy()
     g = int(np.argmax(pfit)); gbest, gfit = pbest[g].copy(), pfit[g]
@@ -289,6 +305,7 @@ def continuous_pso(eval_fn, d, p, rng):
 
 def real_ga(eval_fn, d, p, rng):
     P = rng.random((p["pop_size"], d))
+    if INIT_P != 0.5: P[:, :N_FEAT] = _sparse_feat(rng, (len(P), N_FEAT))
     fit = np.array([eval_fn(x)[0] for x in P])
     curve = [fit.max()]
     for _ in range(p["n_gen"]):

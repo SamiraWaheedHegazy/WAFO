@@ -1,0 +1,170 @@
+{
+ "family": [
+  {
+   "family": "Bandwidth Parameters",
+   "n": 4,
+   "mean_sel": 0.16666666666666666,
+   "top": 0,
+   "share_of_selected": 0.004030632809351068
+  },
+  {
+   "family": "Baseline Features",
+   "n": 21,
+   "mean_sel": 0.23174603174603173,
+   "top": 0,
+   "share_of_selected": 0.029423619508262795
+  },
+  {
+   "family": "Formant Frequencies",
+   "n": 4,
+   "mean_sel": 0.2,
+   "top": 0,
+   "share_of_selected": 0.0048367593712212815
+  },
+  {
+   "family": "Intensity Parameters",
+   "n": 3,
+   "mean_sel": 0.2888888888888889,
+   "top": 0,
+   "share_of_selected": 0.005239822652156389
+  },
+  {
+   "family": "MFCC",
+   "n": 84,
+   "mean_sel": 0.2246031746031746,
+   "top": 1,
+   "share_of_selected": 0.11406690850463523
+  },
+  {
+   "family": "Other",
+   "n": 1,
+   "mean_sel": 0.13333333333333333,
+   "top": 0,
+   "share_of_selected": 0.0008061265618702135
+  },
+  {
+   "family": "TQWT Features",
+   "n": 432,
+   "mean_sel": 0.220679012345679,
+   "top": 2,
+   "share_of_selected": 0.5763804917372027
+  },
+  {
+   "family": "Vocal Fold",
+   "n": 22,
+   "mean_sel": 0.21515151515151515,
+   "top": 0,
+   "share_of_selected": 0.028617492946392584
+  },
+  {
+   "family": "Wavelet Features",
+   "n": 182,
+   "mean_sel": 0.215018315018315,
+   "top": 0,
+   "share_of_selected": 0.23659814590890768
+  }
+ ],
+ "top": [
+  {
+   "feature": "mean_12th_delta_delta",
+   "family": "MFCC",
+   "freq": 0.6
+  },
+  {
+   "feature": "tqwt_entropy_log_dec_14",
+   "family": "TQWT Features",
+   "freq": 0.6
+  },
+  {
+   "feature": "tqwt_minValue_dec_24",
+   "family": "TQWT Features",
+   "freq": 0.6
+  },
+  {
+   "feature": "app_LT_TKEO_mean_6_coef",
+   "family": "Wavelet Features",
+   "freq": 0.5333333333333333
+  },
+  {
+   "feature": "tqwt_TKEO_std_dec_16",
+   "family": "TQWT Features",
+   "freq": 0.5333333333333333
+  },
+  {
+   "feature": "det_entropy_shannon_7_coef",
+   "family": "Wavelet Features",
+   "freq": 0.5333333333333333
+  },
+  {
+   "feature": "tqwt_maxValue_dec_5",
+   "family": "TQWT Features",
+   "freq": 0.5333333333333333
+  },
+  {
+   "feature": "tqwt_medianValue_dec_1",
+   "family": "TQWT Features",
+   "freq": 0.5333333333333333
+  },
+  {
+   "feature": "tqwt_stdValue_dec_31",
+   "family": "TQWT Features",
+   "freq": 0.5333333333333333
+  },
+  {
+   "feature": "tqwt_minValue_dec_21",
+   "family": "TQWT Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "std_6th_delta_delta",
+   "family": "MFCC",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "tqwt_TKEO_mean_dec_3",
+   "family": "TQWT Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "tqwt_medianValue_dec_10",
+   "family": "TQWT Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "tqwt_skewnessValue_dec_19",
+   "family": "TQWT Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "tqwt_meanValue_dec_19",
+   "family": "TQWT Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "det_LT_entropy_shannon_8_coef",
+   "family": "Wavelet Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "det_LT_TKEO_std_9_coef",
+   "family": "Wavelet Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "tqwt_meanValue_dec_26",
+   "family": "TQWT Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "tqwt_meanValue_dec_16",
+   "family": "TQWT Features",
+   "freq": 0.4666666666666667
+  },
+  {
+   "feature": "det_LT_TKEO_mean_4_coef",
+   "family": "Wavelet Features",
+   "freq": 0.4666666666666667
+  }
+ ],
+ "n_runs": 15
+}

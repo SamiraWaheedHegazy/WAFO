@@ -2,7 +2,7 @@
 import os, glob, json, pickle, numpy as np, pandas as pd
 from scipy.stats import friedmanchisquare, t as tdist, binomtest, rankdata
 from sklearn.metrics import accuracy_score, recall_score, f1_score, matthews_corrcoef
-B = "/home/claude/wafo/"
+B = os.environ.get("WAFO_ROOT", ".") + "/"
 METHODS = ["Traditional ML", "PSO", "GA", "AutoML", "Seq PSO+AutoML", "Seq GA+AutoML", "Adv PSO+AutoML", "Adv GA+AutoML"]
 def load(d):
     p = os.path.join(d, "fold_results.pkl")

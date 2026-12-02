@@ -1,0 +1,97 @@
+[
+ {
+  "method": "GWO-FS",
+  "folds": 5,
+  "acc": 74.33919022154316,
+  "acc_sd": 3.8706978002072345,
+  "rec": 52.61194029850746,
+  "f1": 58.872651356993735,
+  "mcc": 0.4122922772155155,
+  "nf": 4.8,
+  "time": 99.84199484080003,
+  "models": [
+   "LR",
+   "LR",
+   "LR",
+   "SVM",
+   "RF"
+  ],
+  "mcnemar_vs_wafoga": 0.014079981429530049
+ },
+ {
+  "method": "WOA-FS",
+  "folds": 5,
+  "acc": 74.20762244291656,
+  "acc_sd": 4.171921519622609,
+  "rec": 53.73134328358209,
+  "f1": 59.25925925925925,
+  "mcc": 0.41156856488864196,
+  "nf": 4.6,
+  "time": 125.6804532138,
+  "models": [
+   "LR",
+   "LR",
+   "LR",
+   "SVM",
+   "RF"
+  ],
+  "mcnemar_vs_wafoga": 0.01058211705170527
+ },
+ {
+  "method": "WAFO-GWO",
+  "folds": 5,
+  "acc": 76.42899584076055,
+  "acc_sd": 1.965888529975395,
+  "rec": 56.71641791044776,
+  "f1": 62.68041237113402,
+  "mcc": 0.46279781708451456,
+  "nf": 4.8,
+  "time": 54.90321250960004,
+  "models": [
+   "SVM",
+   "LR",
+   "SVM",
+   "KNN",
+   "LR"
+  ],
+  "mcnemar_vs_wafoga": 0.47988766169832786
+ },
+ {
+  "method": "WAFO-WOA",
+  "folds": 5,
+  "acc": 77.3389355742297,
+  "acc_sd": 2.330565159627062,
+  "rec": 57.83582089552238,
+  "f1": 64.0495867768595,
+  "mcc": 0.4837955303855095,
+  "nf": 5.2,
+  "time": 159.07988925719997,
+  "models": [
+   "LR",
+   "LR",
+   "KNN",
+   "KNN",
+   "LR"
+  ],
+  "mcnemar_vs_wafoga": 1.0
+ },
+ {
+  "method": "TPOT",
+  "folds": 5,
+  "acc": 75.38833715304304,
+  "acc_sd": 1.7243413368595106,
+  "rec": 51.865671641791046,
+  "f1": 59.52890792291221,
+  "mcc": 0.43367941965071016,
+  "nf": 8.0,
+  "time": 69.29226848860002,
+  "models": [
+   "Pipeline(steps=[('normalizer', Normalize",
+   "Pipeline(steps=[('maxabsscaler', MaxAbsS",
+   "Pipeline(steps=[('minmaxscaler', MinMaxS",
+   "Pipeline(steps=[('normalizer', Normalize",
+   "Pipeline(steps=[('maxabsscaler', MaxAbsS"
+  ],
+  "mcnemar_vs_wafoga": 0.23126568219748722
+ }
+]

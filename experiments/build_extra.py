@@ -1,6 +1,6 @@
 import os, glob, json, pickle, numpy as np, pandas as pd
 from sklearn.metrics import accuracy_score
-B = "/home/claude/wafo/"
+B = os.environ.get("WAFO_ROOT", ".") + "/"
 def load(d):
     p = os.path.join(d, "fold_results.pkl")
     if os.path.exists(p): return pickle.load(open(p, "rb"))

@@ -1,8 +1,14 @@
 scikit-learn==1.9.1
-flaml==2.7.0
+flaml==2.1.2
+xgboost==2.0.3
+lightgbm==4.7.0
 imbalanced-learn==0.14.2
 numpy==2.5.3
 pandas==3.0.5
 scipy==1.18.1
 matplotlib==3.11.2
 openpyxl
+# only for the TPOT comparison (experiments/sota.py)
+tpot==1.1.0
+dask
+distributed
