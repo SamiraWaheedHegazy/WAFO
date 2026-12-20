@@ -1,0 +1,1 @@
+{"dataset": "pima", "method": "Seq PSO+AutoML", "rss_after_import_mb": 177.15625, "n_eval": 1802, "n_eval_fs": 1271, "n_eval_automl": 531, "acc": 0.7467532467532467, "time_s": 255.46330406299967, "peak_rss_mb": 191.98828125, "peak_increase_mb": 14.83203125}

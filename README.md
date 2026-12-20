@@ -29,6 +29,12 @@ Code, data and per-fold results of the master's thesis *"An Automated Framework 
 | `notebooks/` | Google Colab notebooks |
 | `results/` | Excel tables and JSON summaries of every experiment reported in the thesis |
 
+## Revision experiments (external paper)
+`experiments/revision/` reproduces the analyses added after the supervisor's review, on the seed-42 folds:
+- `rev_exp.py` — WAFO-PSO/WAFO-GA with a chosen weight α (0.90, 0.95, 0.99, 1.0), learner order (`REV_PERM`) or input file (`REV_DATA`, e.g. one-hot Statlog Heart); also counts fitness calls, trained candidates and distinct effective pipelines.
+- `cost_exp.py` — time, number of pipeline evaluations and peak memory of WAFO, FLAML, TPOT and the sequential hybrids on one outer fold.
+- `summarise.py` — collects everything into `results/revision/summary.json`; all tables are in `results/Revision_Experiments_External_Paper.xlsx`.
+
 ## Evaluation protocol
 Nested stratified cross-validation: 5 outer folds for testing and 5 inner folds for every data-driven choice, repeated with seeds 42, 7 and 2026. Zeros → missing, median imputation, z-score scaling and resampling are fitted on training folds only.
 

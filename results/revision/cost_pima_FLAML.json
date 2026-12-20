@@ -1,0 +1,1 @@
+{"dataset": "pima", "method": "FLAML", "rss_after_import_mb": 177.03125, "n_eval": 451, "acc": 0.7597402597402597, "time_s": 60.023047643999234, "peak_rss_mb": 190.74609375, "peak_increase_mb": 13.71484375}

@@ -1,0 +1,1 @@
+{"dataset": "parkinson", "method": "Seq GA+AutoML", "rss_after_import_mb": 182.3984375, "n_eval": 1678, "n_eval_fs": 1415, "n_eval_automl": 263, "acc": 0.8235294117647058, "time_s": 248.363930421001, "peak_rss_mb": 209.9453125, "peak_increase_mb": 27.546875}

@@ -1,0 +1,1 @@
+{"dataset": "parkinson", "method": "WAFO-GA", "rss_after_import_mb": 182.33984375, "n_eval": 560, "acc": 0.8431372549019608, "time_s": 34.84802304200093, "peak_rss_mb": 205.03515625, "peak_increase_mb": 22.6953125}

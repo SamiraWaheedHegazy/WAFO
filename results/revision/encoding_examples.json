@@ -1,0 +1,109 @@
+[
+ {
+  "learner": "LR",
+  "interval": "[0/7, 1/7)",
+  "x_learner": 0.07,
+  "floor7x": 0,
+  "h": [
+   0.37,
+   0.8,
+   0.15
+  ],
+  "decoded": {
+   "C": 0.0708
+  }
+ },
+ {
+  "learner": "SVM",
+  "interval": "[1/7, 2/7)",
+  "x_learner": 0.21,
+  "floor7x": 1,
+  "h": [
+   0.62,
+   0.41,
+   0.9
+  ],
+  "decoded": {
+   "C": 3.02,
+   "gamma": 0.01698
+  }
+ },
+ {
+  "learner": "KNN",
+  "interval": "[2/7, 3/7)",
+  "x_learner": 0.36,
+  "floor7x": 2,
+  "h": [
+   0.25,
+   0.77,
+   0.33
+  ],
+  "decoded": {
+   "k": 15,
+   "weights": "distance"
+  }
+ },
+ {
+  "learner": "DT",
+  "interval": "[3/7, 4/7)",
+  "x_learner": 0.5,
+  "floor7x": 3,
+  "h": [
+   0.55,
+   0.08,
+   0.64
+  ],
+  "decoded": {
+   "max_depth": 8,
+   "min_samples_leaf": 3
+  }
+ },
+ {
+  "learner": "RF",
+  "interval": "[4/7, 5/7)",
+  "x_learner": 0.64,
+  "floor7x": 4,
+  "h": [
+   0.73,
+   0.46,
+   0.12
+  ],
+  "decoded": {
+   "n_estimators": 160,
+   "max_depth": 9,
+   "min_samples_leaf": 2
+  }
+ },
+ {
+  "learner": "ET",
+  "interval": "[5/7, 6/7)",
+  "x_learner": 0.79,
+  "floor7x": 5,
+  "h": [
+   0.18,
+   0.95,
+   0.52
+  ],
+  "decoded": {
+   "n_estimators": 77,
+   "max_depth": 14,
+   "min_samples_leaf": 6
+  }
+ },
+ {
+  "learner": "HGB",
+  "interval": "[6/7, 1]",
+  "x_learner": 0.93,
+  "floor7x": 6,
+  "h": [
+   0.44,
+   0.63,
+   0.29
+  ],
+  "decoded": {
+   "learning_rate": 0.0447,
+   "max_depth": 6,
+   "max_iter": 122
+  }
+ }
+]

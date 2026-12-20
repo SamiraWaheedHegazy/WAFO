@@ -1,0 +1,1 @@
+{"dataset": "pima", "method": "TPOT", "rss_after_import_mb": 176.828125, "n_eval": 50, "acc": 0.7467532467532467, "time_s": 75.64451580200148, "peak_rss_mb": 343.9296875, "peak_increase_mb": 167.1015625}

@@ -1,0 +1,1 @@
+{"dataset": "pima", "method": "WAFO-PSO", "rss_after_import_mb": 176.76953125, "n_eval": 364, "acc": 0.7532467532467533, "time_s": 17.204276043999926, "peak_rss_mb": 181.0546875, "peak_increase_mb": 4.28515625}

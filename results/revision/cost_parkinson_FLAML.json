@@ -1,0 +1,1 @@
+{"dataset": "parkinson", "method": "FLAML", "rss_after_import_mb": 182.5546875, "n_eval": 192, "acc": 0.7843137254901961, "time_s": 60.11577702800059, "peak_rss_mb": 270.11328125, "peak_increase_mb": 87.55859375}
