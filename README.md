@@ -4,7 +4,7 @@ Code, data and per-fold results of the master's thesis *"An Automated Framework 
 
 **WAFO** encodes a complete pipeline — feature subset, learning algorithm (7 candidates) and its hyper-parameters — in one real-valued vector, and optimises it with a single metaheuristic search (PSO or GA; GWO and WOA also supported). **WAFO+** adds a resampling gene and a decision-threshold gene and optimises the Matthews correlation coefficient for screening.
 
-## Main results (leakage-free nested CV, 3 seeds × 5 outer folds)
+## Main results (nested CV, 3 seeds × 5 outer folds)
 
 | Dataset (features) | Best pipeline (accuracy %) | WAFO-GA (%) | Features used by WAFO-GA |
 |---|---|---|---|
