@@ -1,0 +1,16 @@
+flfl_pima_s42 R2_DS=pima R2_SEED=42 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_pima_s7 R2_DS=pima R2_SEED=7 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_pima_s2026 R2_DS=pima R2_SEED=2026 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_heart_s42 R2_DS=heart R2_SEED=42 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_heart_s7 R2_DS=heart R2_SEED=7 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_heart_s2026 R2_DS=heart R2_SEED=2026 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_wdbc_s42 R2_DS=wdbc R2_SEED=42 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_wdbc_s7 R2_DS=wdbc R2_SEED=7 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_wdbc_s2026 R2_DS=wdbc R2_SEED=2026 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_parkinson_s42 R2_DS=parkinson R2_SEED=42 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_parkinson_s7 R2_DS=parkinson R2_SEED=7 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flfl_parkinson_s2026 R2_DS=parkinson R2_SEED=2026 R4_MODE=fl SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flleaky_pima_s42 R2_DS=pima R2_SEED=42 R4_MODE=leaky SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flleaky_heart_s42 R2_DS=heart R2_SEED=42 R4_MODE=leaky SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flleaky_wdbc_s42 R2_DS=wdbc R2_SEED=42 R4_MODE=leaky SCRIPT=/home/claude/wafo/r4/r4_flaml.py
+flleaky_parkinson_s42 R2_DS=parkinson R2_SEED=42 R4_MODE=leaky SCRIPT=/home/claude/wafo/r4/r4_flaml.py

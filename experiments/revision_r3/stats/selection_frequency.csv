@@ -1,0 +1,103 @@
+dataset,method,feature,freq
+heart,M8 WAFO-GA,chest,0.6666666666666666
+heart,M8 WAFO-GA,number_of_major_vessels,0.6666666666666666
+heart,M8 WAFO-GA,thal,0.6666666666666666
+heart,M8 WAFO-GA,exercise_induced_angina,0.5333333333333333
+heart,M8 WAFO-GA,slope,0.3333333333333333
+heart,M8 WAFO-GA,resting_electrocardiographic_results,0.3333333333333333
+heart,M8 WAFO-GA,fasting_blood_sugar,0.26666666666666666
+heart,M8 WAFO-GA,sex,0.26666666666666666
+heart,M8 WAFO-GA,oldpeak,0.26666666666666666
+heart,M8 WAFO-GA,maximum_heart_rate_achieved,0.26666666666666666
+heart,M8 WAFO-GA,age,0.13333333333333333
+heart,M8 WAFO-GA,serum_cholestoral,0.13333333333333333
+heart,M8 WAFO-GA,resting_blood_pressure,0.06666666666666667
+heart,M7 WAFO-PSO,chest,0.6666666666666666
+heart,M7 WAFO-PSO,number_of_major_vessels,0.6666666666666666
+heart,M7 WAFO-PSO,thal,0.6666666666666666
+heart,M7 WAFO-PSO,exercise_induced_angina,0.6
+heart,M7 WAFO-PSO,oldpeak,0.4
+heart,M7 WAFO-PSO,maximum_heart_rate_achieved,0.4
+heart,M7 WAFO-PSO,resting_electrocardiographic_results,0.3333333333333333
+heart,M7 WAFO-PSO,age,0.26666666666666666
+heart,M7 WAFO-PSO,serum_cholestoral,0.26666666666666666
+heart,M7 WAFO-PSO,slope,0.2
+heart,M7 WAFO-PSO,sex,0.2
+heart,M7 WAFO-PSO,resting_blood_pressure,0.13333333333333333
+heart,M7 WAFO-PSO,fasting_blood_sugar,0.13333333333333333
+parkinson,M8 WAFO-GA,mean_12th_delta_delta,0.6
+parkinson,M8 WAFO-GA,tqwt_entropy_log_dec_14,0.6
+parkinson,M8 WAFO-GA,tqwt_minValue_dec_24,0.6
+parkinson,M8 WAFO-GA,app_LT_TKEO_mean_6_coef,0.5333333333333333
+parkinson,M8 WAFO-GA,tqwt_stdValue_dec_31,0.5333333333333333
+parkinson,M8 WAFO-GA,det_entropy_shannon_7_coef,0.5333333333333333
+parkinson,M8 WAFO-GA,tqwt_medianValue_dec_1,0.5333333333333333
+parkinson,M8 WAFO-GA,tqwt_TKEO_std_dec_16,0.5333333333333333
+parkinson,M8 WAFO-GA,tqwt_maxValue_dec_5,0.5333333333333333
+parkinson,M8 WAFO-GA,tqwt_TKEO_mean_dec_33,0.4666666666666667
+parkinson,M8 WAFO-GA,det_LT_TKEO_mean_4_coef,0.4666666666666667
+parkinson,M8 WAFO-GA,tqwt_medianValue_dec_10,0.4666666666666667
+parkinson,M8 WAFO-GA,std_MFCC_0th_coef,0.4666666666666667
+parkinson,M8 WAFO-GA,tqwt_TKEO_std_dec_7,0.4666666666666667
+parkinson,M8 WAFO-GA,tqwt_TKEO_mean_dec_3,0.4666666666666667
+parkinson,M7 WAFO-PSO,app_LT_TKEO_std_10_coef,0.6
+parkinson,M7 WAFO-PSO,tqwt_entropy_log_dec_13,0.5333333333333333
+parkinson,M7 WAFO-PSO,Ed2_5_coef,0.5333333333333333
+parkinson,M7 WAFO-PSO,tqwt_energy_dec_31,0.5333333333333333
+parkinson,M7 WAFO-PSO,app_TKEO_std_7_coef,0.5333333333333333
+parkinson,M7 WAFO-PSO,tqwt_TKEO_mean_dec_34,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_kurtosisValue_dec_21,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_kurtosisValue_dec_10,0.4666666666666667
+parkinson,M7 WAFO-PSO,std_8th_delta,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_meanValue_dec_8,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_entropy_shannon_dec_9,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_entropy_shannon_dec_28,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_TKEO_std_dec_27,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_entropy_log_dec_17,0.4666666666666667
+parkinson,M7 WAFO-PSO,tqwt_medianValue_dec_10,0.4666666666666667
+pima,M8 WAFO-GA,Glucose,1.0
+pima,M8 WAFO-GA,BMI,1.0
+pima,M8 WAFO-GA,DiabetesPedigreeFunction,0.6666666666666666
+pima,M8 WAFO-GA,Pregnancies,0.5333333333333333
+pima,M8 WAFO-GA,Insulin,0.5333333333333333
+pima,M8 WAFO-GA,Age,0.5333333333333333
+pima,M8 WAFO-GA,SkinThickness,0.26666666666666666
+pima,M8 WAFO-GA,BloodPressure,0.26666666666666666
+pima,M7 WAFO-PSO,Glucose,1.0
+pima,M7 WAFO-PSO,BMI,1.0
+pima,M7 WAFO-PSO,Age,0.7333333333333333
+pima,M7 WAFO-PSO,BloodPressure,0.6
+pima,M7 WAFO-PSO,DiabetesPedigreeFunction,0.6
+pima,M7 WAFO-PSO,Pregnancies,0.5333333333333333
+pima,M7 WAFO-PSO,SkinThickness,0.3333333333333333
+pima,M7 WAFO-PSO,Insulin,0.3333333333333333
+wdbc,M8 WAFO-GA,mean concavity,0.6
+wdbc,M8 WAFO-GA,compactness error,0.4666666666666667
+wdbc,M8 WAFO-GA,worst texture,0.4666666666666667
+wdbc,M8 WAFO-GA,texture error,0.4
+wdbc,M8 WAFO-GA,area error,0.4
+wdbc,M8 WAFO-GA,worst concave points,0.4
+wdbc,M8 WAFO-GA,worst radius,0.4
+wdbc,M8 WAFO-GA,mean texture,0.4
+wdbc,M8 WAFO-GA,worst symmetry,0.3333333333333333
+wdbc,M8 WAFO-GA,radius error,0.3333333333333333
+wdbc,M8 WAFO-GA,worst compactness,0.26666666666666666
+wdbc,M8 WAFO-GA,worst smoothness,0.26666666666666666
+wdbc,M8 WAFO-GA,mean concave points,0.26666666666666666
+wdbc,M8 WAFO-GA,concave points error,0.26666666666666666
+wdbc,M8 WAFO-GA,smoothness error,0.26666666666666666
+wdbc,M7 WAFO-PSO,worst symmetry,0.5333333333333333
+wdbc,M7 WAFO-PSO,mean concave points,0.4666666666666667
+wdbc,M7 WAFO-PSO,mean smoothness,0.4
+wdbc,M7 WAFO-PSO,mean texture,0.4
+wdbc,M7 WAFO-PSO,texture error,0.4
+wdbc,M7 WAFO-PSO,perimeter error,0.4
+wdbc,M7 WAFO-PSO,worst area,0.4
+wdbc,M7 WAFO-PSO,mean fractal dimension,0.4
+wdbc,M7 WAFO-PSO,worst texture,0.4
+wdbc,M7 WAFO-PSO,compactness error,0.3333333333333333
+wdbc,M7 WAFO-PSO,worst fractal dimension,0.3333333333333333
+wdbc,M7 WAFO-PSO,worst concavity,0.3333333333333333
+wdbc,M7 WAFO-PSO,concave points error,0.3333333333333333
+wdbc,M7 WAFO-PSO,worst smoothness,0.3333333333333333
+wdbc,M7 WAFO-PSO,area error,0.3333333333333333

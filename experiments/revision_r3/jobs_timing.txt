@@ -1,0 +1,20 @@
+gene_pima_ga_s42 R2_DS=pima R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full
+canon_pima_ga_s42 R2_DS=pima R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full R2_CANON=1
+gene_pima_pso_s42 R2_DS=pima R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full
+canon_pima_pso_s42 R2_DS=pima R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full R2_CANON=1
+budget_pima_s42 R2_DS=pima SCRIPT=/home/claude/wafo/r2/r2_budget.py
+gene_heart_ga_s42 R2_DS=heart R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full
+canon_heart_ga_s42 R2_DS=heart R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full R2_CANON=1
+gene_heart_pso_s42 R2_DS=heart R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full
+canon_heart_pso_s42 R2_DS=heart R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full R2_CANON=1
+budget_heart_s42 R2_DS=heart SCRIPT=/home/claude/wafo/r2/r2_budget.py
+gene_parkinson_ga_s42 R2_DS=parkinson R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full R2_NFOLDS=3
+canon_parkinson_ga_s42 R2_DS=parkinson R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full R2_CANON=1 R2_NFOLDS=3
+gene_parkinson_pso_s42 R2_DS=parkinson R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full R2_NFOLDS=3
+canon_parkinson_pso_s42 R2_DS=parkinson R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full R2_CANON=1 R2_NFOLDS=3
+budget_parkinson_s42 R2_DS=parkinson SCRIPT=/home/claude/wafo/r2/r2_budget.py R2_NFOLDS=3
+gene_wdbc_ga_s42 R2_DS=wdbc R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full R2_NFOLDS=3
+canon_wdbc_ga_s42 R2_DS=wdbc R2_SEED=42 R2_ENGINE=ga R2_VARIANT=full R2_CANON=1 R2_NFOLDS=3
+gene_wdbc_pso_s42 R2_DS=wdbc R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full R2_NFOLDS=3
+canon_wdbc_pso_s42 R2_DS=wdbc R2_SEED=42 R2_ENGINE=pso R2_VARIANT=full R2_CANON=1 R2_NFOLDS=3
+budget_wdbc_s42 R2_DS=wdbc SCRIPT=/home/claude/wafo/r2/r2_budget.py R2_NFOLDS=3
